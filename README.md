@@ -76,7 +76,7 @@ Si quieres crearlo tú: `./construir-deb.sh` (hace falta haber ejecutado antes `
 ### Opción 2: solo para tu usuario (sin sudo)
 
 ```bash
-git clone https://github.com/saerfdvdvf/tasks-show.git
+git clone https://github.com/un1vers-tc/tasks-show.git
 cd tasks-show
 ./install.sh            # o ./install.sh --sin-sudo si no puedes usar sudo
 ```
